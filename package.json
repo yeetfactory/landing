@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "description": "Landing page for yeetfactory",
   "private": true,
+  "license": "GPL-3.0-only",
   "type": "module",
   "imports": {
     "#/*": "./src/*"
